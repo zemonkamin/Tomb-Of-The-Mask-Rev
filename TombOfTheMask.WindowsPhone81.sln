@@ -1,0 +1,31 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 14
+VisualStudioVersion = 14.0.25420.1
+MinimumVisualStudioVersion = 12.0.21005.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Tomb of the Mask (WindowsPhone81)", "Platforms\WindowsPhone81\TombOfTheMask.WindowsPhone81.vcxproj", "{8F767E37-6583-414C-A84A-5FA60F52BD39}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x86 = Debug|x86
+		Debug|ARM = Debug|ARM
+		Release|x86 = Release|x86
+		Release|ARM = Release|ARM
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8F767E37-6583-414C-A84A-5FA60F52BD39}.Debug|x86.ActiveCfg = Debug|Win32
+		{8F767E37-6583-414C-A84A-5FA60F52BD39}.Debug|x86.Build.0 = Debug|Win32
+		{8F767E37-6583-414C-A84A-5FA60F52BD39}.Debug|x86.Deploy.0 = Debug|Win32
+		{8F767E37-6583-414C-A84A-5FA60F52BD39}.Debug|ARM.ActiveCfg = Debug|ARM
+		{8F767E37-6583-414C-A84A-5FA60F52BD39}.Debug|ARM.Build.0 = Debug|ARM
+		{8F767E37-6583-414C-A84A-5FA60F52BD39}.Debug|ARM.Deploy.0 = Debug|ARM
+		{8F767E37-6583-414C-A84A-5FA60F52BD39}.Release|x86.ActiveCfg = Release|Win32
+		{8F767E37-6583-414C-A84A-5FA60F52BD39}.Release|x86.Build.0 = Release|Win32
+		{8F767E37-6583-414C-A84A-5FA60F52BD39}.Release|x86.Deploy.0 = Release|Win32
+		{8F767E37-6583-414C-A84A-5FA60F52BD39}.Release|ARM.ActiveCfg = Release|ARM
+		{8F767E37-6583-414C-A84A-5FA60F52BD39}.Release|ARM.Build.0 = Release|ARM
+		{8F767E37-6583-414C-A84A-5FA60F52BD39}.Release|ARM.Deploy.0 = Release|ARM
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

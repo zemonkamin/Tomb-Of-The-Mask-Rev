@@ -1,0 +1,13 @@
+Build/
+__pycache__/
+.vs/
+ipch/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+Signing/*.pfx
+Signing/*.cer
+*.sdf
+*.opensdf
+Packages/

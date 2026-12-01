@@ -1,0 +1,451 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="$(GameRoot)Source\Audio\GameAudio.cpp">
+      <Link>Source\Audio\GameAudio.cpp</Link>
+      <CompileAsWinRT>false</CompileAsWinRT>
+    </ClCompile>
+    <ClInclude Include="$(GameRoot)Source\Audio\GameAudio.h">
+      <Link>Source\Audio\GameAudio.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\Audio\MusicPlayback.h">
+      <Link>Source\Audio\MusicPlayback.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\Core\Collision.h">
+      <Link>Source\Core\Collision.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\Core\GameplayAudio.h">
+      <Link>Source\Core\GameplayAudio.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\Core\LevelTileType.h">
+      <Link>Source\Core\LevelTileType.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\Core\OriginalCamera.h">
+      <Link>Source\Core\OriginalCamera.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\Core\PortOptions.h">
+      <Link>Source\Core\PortOptions.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\Core\SoundCue.h">
+      <Link>Source\Core\SoundCue.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\Gameplay\Actor.h">
+      <Link>Source\Gameplay\Actor.h</Link>
+    </ClInclude>
+    <ClCompile Include="$(GameRoot)Source\Gameplay\Actors.cpp">
+      <Link>Source\Gameplay\Actors.cpp</Link>
+      <CompileAsWinRT>false</CompileAsWinRT>
+    </ClCompile>
+    <ClCompile Include="$(GameRoot)Source\Gameplay\Arcade.cpp">
+      <Link>Source\Gameplay\Arcade.cpp</Link>
+      <CompileAsWinRT>false</CompileAsWinRT>
+    </ClCompile>
+    <ClCompile Include="$(GameRoot)Source\Gameplay\ArcadeSchedule.cpp">
+      <Link>Source\Gameplay\ArcadeSchedule.cpp</Link>
+      <CompileAsWinRT>false</CompileAsWinRT>
+    </ClCompile>
+    <ClInclude Include="$(GameRoot)Source\Gameplay\ArcadeSchedule.h">
+      <Link>Source\Gameplay\ArcadeSchedule.h</Link>
+    </ClInclude>
+    <ClCompile Include="$(GameRoot)Source\Gameplay\ArcadeSnakes.cpp">
+      <Link>Source\Gameplay\ArcadeSnakes.cpp</Link>
+      <CompileAsWinRT>false</CompileAsWinRT>
+    </ClCompile>
+    <ClCompile Include="$(GameRoot)Source\Gameplay\ArcadeStreaming.cpp">
+      <Link>Source\Gameplay\ArcadeStreaming.cpp</Link>
+      <CompileAsWinRT>false</CompileAsWinRT>
+    </ClCompile>
+    <ClCompile Include="$(GameRoot)Source\Gameplay\ArcadeWorld.cpp">
+      <Link>Source\Gameplay\ArcadeWorld.cpp</Link>
+      <CompileAsWinRT>false</CompileAsWinRT>
+    </ClCompile>
+    <ClInclude Include="$(GameRoot)Source\Gameplay\Energy.h">
+      <Link>Source\Gameplay\Energy.h</Link>
+    </ClInclude>
+    <ClCompile Include="$(GameRoot)Source\Gameplay\GameSession.cpp">
+      <Link>Source\Gameplay\GameSession.cpp</Link>
+      <CompileAsWinRT>false</CompileAsWinRT>
+    </ClCompile>
+    <ClInclude Include="$(GameRoot)Source\Gameplay\GameSession.h">
+      <Link>Source\Gameplay\GameSession.h</Link>
+    </ClInclude>
+    <ClCompile Include="$(GameRoot)Source\Gameplay\LevelNotice.cpp">
+      <Link>Source\Gameplay\LevelNotice.cpp</Link>
+      <CompileAsWinRT>false</CompileAsWinRT>
+    </ClCompile>
+    <ClInclude Include="$(GameRoot)Source\Gameplay\LightBall.h">
+      <Link>Source\Gameplay\LightBall.h</Link>
+    </ClInclude>
+    <ClCompile Include="$(GameRoot)Source\Gameplay\LightBalls.cpp">
+      <Link>Source\Gameplay\LightBalls.cpp</Link>
+      <CompileAsWinRT>false</CompileAsWinRT>
+    </ClCompile>
+    <ClCompile Include="$(GameRoot)Source\Gameplay\MapPopups.cpp">
+      <Link>Source\Gameplay\MapPopups.cpp</Link>
+      <CompileAsWinRT>false</CompileAsWinRT>
+    </ClCompile>
+    <ClCompile Include="$(GameRoot)Source\Gameplay\Masks.cpp">
+      <Link>Source\Gameplay\Masks.cpp</Link>
+      <CompileAsWinRT>false</CompileAsWinRT>
+    </ClCompile>
+    <ClCompile Include="$(GameRoot)Source\Gameplay\Missions.cpp">
+      <Link>Source\Gameplay\Missions.cpp</Link>
+      <CompileAsWinRT>false</CompileAsWinRT>
+    </ClCompile>
+    <ClInclude Include="$(GameRoot)Source\Gameplay\Missions.h">
+      <Link>Source\Gameplay\Missions.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\Gameplay\Monkey.h">
+      <Link>Source\Gameplay\Monkey.h</Link>
+    </ClInclude>
+    <ClCompile Include="$(GameRoot)Source\Gameplay\Monkeys.cpp">
+      <Link>Source\Gameplay\Monkeys.cpp</Link>
+      <CompileAsWinRT>false</CompileAsWinRT>
+    </ClCompile>
+    <ClInclude Include="$(GameRoot)Source\Gameplay\MovingPlatform.h">
+      <Link>Source\Gameplay\MovingPlatform.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\Gameplay\OriginalActors.h">
+      <Link>Source\Gameplay\OriginalActors.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\Gameplay\OriginalArcade.h">
+      <Link>Source\Gameplay\OriginalArcade.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\Gameplay\OriginalMasks.h">
+      <Link>Source\Gameplay\OriginalMasks.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\Gameplay\OriginalMissions.h">
+      <Link>Source\Gameplay\OriginalMissions.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\Gameplay\OriginalPlayerEffects.h">
+      <Link>Source\Gameplay\OriginalPlayerEffects.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\Gameplay\OriginalPowerups.h">
+      <Link>Source\Gameplay\OriginalPowerups.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\Gameplay\OriginalRewardEffects.h">
+      <Link>Source\Gameplay\OriginalRewardEffects.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\Gameplay\OriginalRoulette.h">
+      <Link>Source\Gameplay\OriginalRoulette.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\Gameplay\OriginalShield.h">
+      <Link>Source\Gameplay\OriginalShield.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\Gameplay\OriginalStore.h">
+      <Link>Source\Gameplay\OriginalStore.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\Gameplay\OriginalTeeth.h">
+      <Link>Source\Gameplay\OriginalTeeth.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\Gameplay\OriginalWind.h">
+      <Link>Source\Gameplay\OriginalWind.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\Gameplay\OriginalWorldColors.h">
+      <Link>Source\Gameplay\OriginalWorldColors.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\Gameplay\OriginalWorldParticles.h">
+      <Link>Source\Gameplay\OriginalWorldParticles.h</Link>
+    </ClInclude>
+    <ClCompile Include="$(GameRoot)Source\Gameplay\Pause.cpp">
+      <Link>Source\Gameplay\Pause.cpp</Link>
+      <CompileAsWinRT>false</CompileAsWinRT>
+    </ClCompile>
+    <ClCompile Include="$(GameRoot)Source\Gameplay\Platforms.cpp">
+      <Link>Source\Gameplay\Platforms.cpp</Link>
+      <CompileAsWinRT>false</CompileAsWinRT>
+    </ClCompile>
+    <ClCompile Include="$(GameRoot)Source\Gameplay\PlayerAnimation.cpp">
+      <Link>Source\Gameplay\PlayerAnimation.cpp</Link>
+      <CompileAsWinRT>false</CompileAsWinRT>
+    </ClCompile>
+    <ClInclude Include="$(GameRoot)Source\Gameplay\PlayerAnimation.h">
+      <Link>Source\Gameplay\PlayerAnimation.h</Link>
+    </ClInclude>
+    <ClCompile Include="$(GameRoot)Source\Gameplay\Powerups.cpp">
+      <Link>Source\Gameplay\Powerups.cpp</Link>
+      <CompileAsWinRT>false</CompileAsWinRT>
+    </ClCompile>
+    <ClCompile Include="$(GameRoot)Source\Gameplay\Purchases.cpp">
+      <Link>Source\Gameplay\Purchases.cpp</Link>
+      <CompileAsWinRT>false</CompileAsWinRT>
+    </ClCompile>
+    <ClCompile Include="$(GameRoot)Source\Gameplay\ResultTransitions.cpp">
+      <Link>Source\Gameplay\ResultTransitions.cpp</Link>
+      <CompileAsWinRT>false</CompileAsWinRT>
+    </ClCompile>
+    <ClCompile Include="$(GameRoot)Source\Gameplay\Revive.cpp">
+      <Link>Source\Gameplay\Revive.cpp</Link>
+      <CompileAsWinRT>false</CompileAsWinRT>
+    </ClCompile>
+    <ClCompile Include="$(GameRoot)Source\Gameplay\RewardEffects.cpp">
+      <Link>Source\Gameplay\RewardEffects.cpp</Link>
+      <CompileAsWinRT>false</CompileAsWinRT>
+    </ClCompile>
+    <ClInclude Include="$(GameRoot)Source\Gameplay\RewardEffects.h">
+      <Link>Source\Gameplay\RewardEffects.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\Gameplay\Rotor.h">
+      <Link>Source\Gameplay\Rotor.h</Link>
+    </ClInclude>
+    <ClCompile Include="$(GameRoot)Source\Gameplay\Rotors.cpp">
+      <Link>Source\Gameplay\Rotors.cpp</Link>
+      <CompileAsWinRT>false</CompileAsWinRT>
+    </ClCompile>
+    <ClCompile Include="$(GameRoot)Source\Gameplay\Roulette.cpp">
+      <Link>Source\Gameplay\Roulette.cpp</Link>
+      <CompileAsWinRT>false</CompileAsWinRT>
+    </ClCompile>
+    <ClCompile Include="$(GameRoot)Source\Gameplay\Shield.cpp">
+      <Link>Source\Gameplay\Shield.cpp</Link>
+      <CompileAsWinRT>false</CompileAsWinRT>
+    </ClCompile>
+    <ClInclude Include="$(GameRoot)Source\Gameplay\Snake.h">
+      <Link>Source\Gameplay\Snake.h</Link>
+    </ClInclude>
+    <ClCompile Include="$(GameRoot)Source\Gameplay\Snakes.cpp">
+      <Link>Source\Gameplay\Snakes.cpp</Link>
+      <CompileAsWinRT>false</CompileAsWinRT>
+    </ClCompile>
+    <ClInclude Include="$(GameRoot)Source\Gameplay\SpikeTrap.h">
+      <Link>Source\Gameplay\SpikeTrap.h</Link>
+    </ClInclude>
+    <ClCompile Include="$(GameRoot)Source\Gameplay\SpikeTraps.cpp">
+      <Link>Source\Gameplay\SpikeTraps.cpp</Link>
+      <CompileAsWinRT>false</CompileAsWinRT>
+    </ClCompile>
+    <ClInclude Include="$(GameRoot)Source\Gameplay\StoryProgress.h">
+      <Link>Source\Gameplay\StoryProgress.h</Link>
+    </ClInclude>
+    <ClCompile Include="$(GameRoot)Source\Gameplay\Teeth.cpp">
+      <Link>Source\Gameplay\Teeth.cpp</Link>
+      <CompileAsWinRT>false</CompileAsWinRT>
+    </ClCompile>
+    <ClInclude Include="$(GameRoot)Source\Gameplay\Teeth.h">
+      <Link>Source\Gameplay\Teeth.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\Gameplay\TileRules.h">
+      <Link>Source\Gameplay\TileRules.h</Link>
+    </ClInclude>
+    <ClCompile Include="$(GameRoot)Source\Gameplay\Tutorial.cpp">
+      <Link>Source\Gameplay\Tutorial.cpp</Link>
+      <CompileAsWinRT>false</CompileAsWinRT>
+    </ClCompile>
+    <ClCompile Include="$(GameRoot)Source\Gameplay\Wind.cpp">
+      <Link>Source\Gameplay\Wind.cpp</Link>
+      <CompileAsWinRT>false</CompileAsWinRT>
+    </ClCompile>
+    <ClInclude Include="$(GameRoot)Source\Gameplay\Wind.h">
+      <Link>Source\Gameplay\Wind.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\Gameplay\WorldColors.h">
+      <Link>Source\Gameplay\WorldColors.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\Gameplay\WorldParticles.h">
+      <Link>Source\Gameplay\WorldParticles.h</Link>
+    </ClInclude>
+    <ApplicationDefinition Include="$(GameRoot)Source\Platform\Windows\App.xaml">
+      <Link>App.xaml</Link>
+    </ApplicationDefinition>
+    <ClCompile Include="$(GameRoot)Source\Platform\Windows\App.xaml.cpp">
+      <Link>Source\Platform\Windows\App.xaml.cpp</Link>
+      <CompileAsWinRT>true</CompileAsWinRT>
+      <DependentUpon>App.xaml</DependentUpon>
+    </ClCompile>
+    <ClInclude Include="$(GameRoot)Source\Platform\Windows\App.xaml.h">
+      <Link>Source\Platform\Windows\App.xaml.h</Link>
+      <DependentUpon>App.xaml</DependentUpon>
+    </ClInclude>
+    <ClCompile Include="$(GameRoot)Source\Platform\Windows\Common\DeviceResources.cpp">
+      <Link>Source\Platform\Windows\Common\DeviceResources.cpp</Link>
+      <CompileAsWinRT>true</CompileAsWinRT>
+    </ClCompile>
+    <ClInclude Include="$(GameRoot)Source\Platform\Windows\Common\DeviceResources.h">
+      <Link>Source\Platform\Windows\Common\DeviceResources.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\Platform\Windows\Common\DirectXHelper.h">
+      <Link>Source\Platform\Windows\Common\DirectXHelper.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\Platform\Windows\Common\StepTimer.h">
+      <Link>Source\Platform\Windows\Common\StepTimer.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\Platform\Windows\Common\SwapChainSizing.h">
+      <Link>Source\Platform\Windows\Common\SwapChainSizing.h</Link>
+    </ClInclude>
+    <Page Include="$(GameRoot)Source\Platform\Windows\DirectXPage.xaml">
+      <Link>DirectXPage.xaml</Link>
+    </Page>
+    <ClCompile Include="$(GameRoot)Source\Platform\Windows\DirectXPage.xaml.cpp">
+      <Link>Source\Platform\Windows\DirectXPage.xaml.cpp</Link>
+      <CompileAsWinRT>true</CompileAsWinRT>
+      <DependentUpon>DirectXPage.xaml</DependentUpon>
+    </ClCompile>
+    <ClInclude Include="$(GameRoot)Source\Platform\Windows\DirectXPage.xaml.h">
+      <Link>Source\Platform\Windows\DirectXPage.xaml.h</Link>
+      <DependentUpon>DirectXPage.xaml</DependentUpon>
+    </ClInclude>
+    <ClCompile Include="$(GameRoot)Source\Platform\Windows\GameHost.cpp">
+      <Link>Source\Platform\Windows\GameHost.cpp</Link>
+      <CompileAsWinRT>true</CompileAsWinRT>
+    </ClCompile>
+    <ClInclude Include="$(GameRoot)Source\Platform\Windows\GameHost.h">
+      <Link>Source\Platform\Windows\GameHost.h</Link>
+    </ClInclude>
+    <ClCompile Include="$(GameRoot)Source\Platform\Windows\pch.cpp">
+      <Link>Source\Platform\Windows\pch.cpp</Link>
+      <CompileAsWinRT>true</CompileAsWinRT>
+    </ClCompile>
+    <ClInclude Include="$(GameRoot)Source\Platform\Windows\pch.h">
+      <Link>Source\Platform\Windows\pch.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\Platform\Windows\WindowPolicy.h">
+      <Link>Source\Platform\Windows\WindowPolicy.h</Link>
+    </ClInclude>
+    <ClCompile Include="$(GameRoot)Source\Rendering\GameRenderer.cpp">
+      <Link>Source\Rendering\GameRenderer.cpp</Link>
+      <CompileAsWinRT>false</CompileAsWinRT>
+    </ClCompile>
+    <ClInclude Include="$(GameRoot)Source\Rendering\GameRenderer.h">
+      <Link>Source\Rendering\GameRenderer.h</Link>
+    </ClInclude>
+    <ClCompile Include="$(GameRoot)Source\Rendering\Hud.cpp">
+      <Link>Source\Rendering\Hud.cpp</Link>
+      <CompileAsWinRT>false</CompileAsWinRT>
+    </ClCompile>
+    <ClCompile Include="$(GameRoot)Source\Rendering\Menu.cpp">
+      <Link>Source\Rendering\Menu.cpp</Link>
+      <CompileAsWinRT>false</CompileAsWinRT>
+    </ClCompile>
+    <ClInclude Include="$(GameRoot)Source\Rendering\OriginalFont.h">
+      <Link>Source\Rendering\OriginalFont.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\Rendering\OriginalHud.h">
+      <Link>Source\Rendering\OriginalHud.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\Rendering\OriginalLevelPopup.h">
+      <Link>Source\Rendering\OriginalLevelPopup.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\Rendering\OriginalMenuAnimations.h">
+      <Link>Source\Rendering\OriginalMenuAnimations.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\Rendering\OriginalMenus.h">
+      <Link>Source\Rendering\OriginalMenus.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\Rendering\OriginalReviveUI.h">
+      <Link>Source\Rendering\OriginalReviveUI.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\Rendering\OriginalSprites.h">
+      <Link>Source\Rendering\OriginalSprites.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\Rendering\OriginalTutorial.h">
+      <Link>Source\Rendering\OriginalTutorial.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\Rendering\OriginalVisuals.h">
+      <Link>Source\Rendering\OriginalVisuals.h</Link>
+    </ClInclude>
+    <ClCompile Include="$(GameRoot)Source\Rendering\Shop.cpp">
+      <Link>Source\Rendering\Shop.cpp</Link>
+      <CompileAsWinRT>false</CompileAsWinRT>
+    </ClCompile>
+    <ClCompile Include="$(GameRoot)Source\Rendering\StageMap.cpp">
+      <Link>Source\Rendering\StageMap.cpp</Link>
+      <CompileAsWinRT>false</CompileAsWinRT>
+    </ClCompile>
+    <ClInclude Include="$(GameRoot)Source\UI\CoinsShopPresentation.h">
+      <Link>Source\UI\CoinsShopPresentation.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\UI\GameUi.h">
+      <Link>Source\UI\GameUi.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\UI\Introduction.h">
+      <Link>Source\UI\Introduction.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\UI\LanguagePresentation.h">
+      <Link>Source\UI\LanguagePresentation.h</Link>
+    </ClInclude>
+    <ClCompile Include="$(GameRoot)Source\UI\Localization.cpp">
+      <Link>Source\UI\Localization.cpp</Link>
+      <CompileAsWinRT>false</CompileAsWinRT>
+    </ClCompile>
+    <ClInclude Include="$(GameRoot)Source\UI\Localization.h">
+      <Link>Source\UI\Localization.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\UI\MissionLayout.h">
+      <Link>Source\UI\MissionLayout.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\UI\MissionPresentation.h">
+      <Link>Source\UI\MissionPresentation.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\UI\OriginalCoinsShop.h">
+      <Link>Source\UI\OriginalCoinsShop.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\UI\OriginalConfirmExitGroups.h">
+      <Link>Source\UI\OriginalConfirmExitGroups.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\UI\OriginalDefeatGroups.h">
+      <Link>Source\UI\OriginalDefeatGroups.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\UI\OriginalEnergyGroups.h">
+      <Link>Source\UI\OriginalEnergyGroups.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\UI\OriginalLanguageGroups.h">
+      <Link>Source\UI\OriginalLanguageGroups.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\UI\OriginalMainShop.h">
+      <Link>Source\UI\OriginalMainShop.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\UI\OriginalMissionBlink.h">
+      <Link>Source\UI\OriginalMissionBlink.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\UI\OriginalPauseGroups.h">
+      <Link>Source\UI\OriginalPauseGroups.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\UI\OriginalResultsGroups.h">
+      <Link>Source\UI\OriginalResultsGroups.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\UI\OriginalSettingsGroups.h">
+      <Link>Source\UI\OriginalSettingsGroups.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\UI\OriginalShopTabs.h">
+      <Link>Source\UI\OriginalShopTabs.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\UI\OriginalStageInfoGroups.h">
+      <Link>Source\UI\OriginalStageInfoGroups.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\UI\OriginalStrings.h">
+      <Link>Source\UI\OriginalStrings.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\UI\RouletteMotion.h">
+      <Link>Source\UI\RouletteMotion.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\UI\RoulettePresentation.h">
+      <Link>Source\UI\RoulettePresentation.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\UI\ScrollMotion.h">
+      <Link>Source\UI\ScrollMotion.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\UI\SettingsPresentation.h">
+      <Link>Source\UI\SettingsPresentation.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\UI\ShopLayout.h">
+      <Link>Source\UI\ShopLayout.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\UI\StageMap.h">
+      <Link>Source\UI\StageMap.h</Link>
+    </ClInclude>
+    <ClInclude Include="$(GameRoot)Source\UI\UiLayout.h">
+      <Link>Source\UI\UiLayout.h</Link>
+    </ClInclude>
+    <None Include="$(GameRoot)Assets\Runtime\**\*.*">
+      <DeploymentContent>true</DeploymentContent>
+      <Link>Content\%(RecursiveDir)%(Filename)%(Extension)</Link>
+      <TargetPath>Content\%(RecursiveDir)%(Filename)%(Extension)</TargetPath>
+    </None>
+    <Image Include="$(GameRoot)Assets\PackagePhone81\*.png" Condition="'$(TombOfTheMaskPlatform)'=='WindowsPhone81'">
+      <Link>Assets\%(Filename)%(Extension)</Link>
+    </Image>
+    <Image Include="$(GameRoot)Assets\Package\*.png" Condition="'$(TombOfTheMaskPlatform)'!='WindowsPhone81'">
+      <Link>Assets\%(Filename)%(Extension)</Link>
+    </Image>
+  </ItemGroup>
+</Project>

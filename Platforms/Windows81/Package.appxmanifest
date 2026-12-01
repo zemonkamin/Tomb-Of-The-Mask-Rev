@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Package xmlns="http://schemas.microsoft.com/appx/2010/manifest" xmlns:m2="http://schemas.microsoft.com/appx/2013/manifest">
+  <Identity Name="LegacyProjects.TombOfTheMask.Windows81" Publisher="CN=TombOfTheMask.Development" Version="1.6.0.0" />
+  <Properties><DisplayName>Tomb of the Mask</DisplayName><PublisherDisplayName>Development</PublisherDisplayName><Logo>Assets\StoreLogo.png</Logo></Properties>
+  <Prerequisites><OSMinVersion>6.3.0</OSMinVersion><OSMaxVersionTested>6.3.0</OSMaxVersionTested></Prerequisites>
+  <Resources><Resource Language="x-generate" /></Resources>
+  <Applications><Application Id="App" Executable="$targetnametoken$.exe" EntryPoint="TombOfTheMask.App">
+    <m2:VisualElements DisplayName="Tomb of the Mask" Description="Tomb of the Mask" Square150x150Logo="Assets\Square150x150Logo.png" Square30x30Logo="Assets\Square30x30Logo.png" ForegroundText="light" BackgroundColor="transparent">
+      <m2:DefaultTile Square70x70Logo="Assets\Square70x70Logo.png" Wide310x150Logo="Assets\Wide310x150Logo.png" />
+      <m2:SplashScreen Image="Assets\SplashScreen.png" BackgroundColor="transparent" />
+    </m2:VisualElements>
+  </Application></Applications>
+</Package>

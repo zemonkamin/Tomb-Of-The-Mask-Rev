@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <GameRoot>$(MSBuildThisFileDirectory)</GameRoot>
+    <RepositoryRoot>$(GameRoot)..\</RepositoryRoot>
+    <OutDir>$(RepositoryRoot)Build\$(TombOfTheMaskPlatform)\$(Platform)\$(Configuration)\</OutDir>
+    <IntDir>$(RepositoryRoot)Build\obj\$(TombOfTheMaskPlatform)\$(Platform)\$(Configuration)\</IntDir>
+    <GeneratedFilesDir>$(IntDir)Generated\</GeneratedFilesDir>
+    <AppxPackageDir>$(RepositoryRoot)Build\Packages\$(TombOfTheMaskPlatform)\$(Configuration)\</AppxPackageDir>
+    <TargetName>TombOfTheMask</TargetName>
+    <!-- Match the SDK's Phone 8.1 developer-deployment package format. -->
+    <AppxPackageSigningEnabled Condition="'$(TombOfTheMaskPlatform)'=='WindowsPhone81'">false</AppxPackageSigningEnabled>
+    <AppxPackageSigningEnabled Condition="'$(TombOfTheMaskPlatform)'!='WindowsPhone81'">false</AppxPackageSigningEnabled>
+    <AppxBundle Condition="'$(TombOfTheMaskPlatform)'!='UWP'">Never</AppxBundle>
+    <AppxBundle Condition="'$(TombOfTheMaskPlatform)'=='UWP'">Always</AppxBundle>
+    <AppxBundlePlatforms Condition="'$(TombOfTheMaskPlatform)'=='UWP'">x86|x64|ARM</AppxBundlePlatforms>
+    <UseSubFolderForOutputDirDuringMultiPlatformBuild>false</UseSubFolderForOutputDirDuringMultiPlatformBuild>
+    <PlatformSpecificBundleArtifactsListDir>$(RepositoryRoot)Build\BundleArtifacts\$(TombOfTheMaskPlatform)\$(Configuration)\</PlatformSpecificBundleArtifactsListDir>
+    <GenerateAppInstallerFile>false</GenerateAppInstallerFile>
+    <WindowsRuntimeLibrary Condition="'$(Configuration)'=='Debug'">vccorlibd.lib</WindowsRuntimeLibrary>
+    <WindowsRuntimeLibrary Condition="'$(Configuration)'!='Debug'">vccorlib.lib</WindowsRuntimeLibrary>
+  </PropertyGroup>
+  <ItemDefinitionGroup>
+    <ClCompile>
+      <AdditionalIncludeDirectories>$(GameRoot)Source;$(GameRoot)Source\Platform\Windows;$(GeneratedFilesDir);$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <PreprocessorDefinitions>$(TombOfTheMaskPlatformDefine);NOMINMAX;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <WarningLevel>Level3</WarningLevel>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <CompileAsWinRT>true</CompileAsWinRT>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+    </ClCompile>
+    <FxCompile><HeaderFileOutput></HeaderFileOutput></FxCompile>
+    <Link><AdditionalDependencies>$(WindowsRuntimeLibrary);RuntimeObject.lib;DXGI.lib;D3D11.lib;D2D1.lib;DWrite.lib;WindowsCodecs.lib;XAudio2.lib;MFPlat.lib;mfreadwrite.lib;mfuuid.lib;%(AdditionalDependencies)</AdditionalDependencies></Link>
+  </ItemDefinitionGroup>
+</Project>
